@@ -1,0 +1,36 @@
+# Unity / 团结引擎 — 标准忽略规则
+
+# 生成目录
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# 团结引擎额外缓存
+*.log
+*.db
+*.pid
+workerlic
+FSTimeGet-*
+
+# IDE
+.vs/
+.vscode/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 大文件 / 其他
+packages-lock.json
+
+# 截图（可选，如果想保留就删掉这行）
+screenshots/
